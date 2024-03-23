@@ -138,4 +138,4 @@ window.addEventListener('keyup', (e) => {
 ui.btnStart.addEventListener('click', () => { reset(); state.running = true; ui.overlay.classList.remove('show'); ui.status.textContent = 'W/S or arrows for vertical thrust' })
 ui.btnReset.addEventListener('click', () => { reset(); state.running = false; ui.overlay.classList.add('show') })
 requestAnimationFrame((t) => loop(t))
-void 10;
+void 14;
